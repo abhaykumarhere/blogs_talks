@@ -1,5 +1,6 @@
 ### Blog Posts 📝
 _Here is the list of some of my blogs I am proud of:_
+- [10 Open Source Projects from the CNCF Ecosystem](https://www.linkedin.com/pulse/top-10-open-source-projects-from-cncf-ecosystem-abhay-kumar-z1tdc/?trackingId=M2146PJhR%2F%2BU8y9KuGy9lg%3D%3D)
 - [Microservices Architecture : A Beginner-Friendly Guide](https://abhaykumarhere.hashnode.dev/microservices-architecture-a-beginner-friendly-guide?utm_source=hashnode&utm_medium=feed)
 - [Docker Fundamentals : From Architecture to Your First Container](https://abhaykumarhere.hashnode.dev/getting-started-with-docker?utm_source=hashnode&utm_medium=feed)
 - [Kubernetes Fundamentals: Container Orchestration from Architecture to Deployment](https://abhaysblogg.hashnode.dev/kubernetes-fundamentals-container-orchestration-from-architecture-to-deployment?utm_source=hashnode&utm_medium=feed)
