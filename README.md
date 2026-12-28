@@ -7,3 +7,11 @@ _Here is the list of some of my blogs I am proud of:_
 - [GitHub Actions Fundamentals : Automate Everything — From Code Push to Production](https://abhaykumarhere.hashnode.dev/github-actions-fundamentals-automate-everything-from-code-push-to-production?utm_source=hashnode&utm_medium=feed)
 
 _If you'd like me to write for your publication, please feel free to [drop me a line ᯓ➤](https://www.linkedin.com/in/abhaykumar-here/)_
+
+### Public Talks 🎤
+
+_Here is some of talks from various communities and events:_
+- [ClusterVerse – CNCF Kolkata Community Meetup](https://ocgroups.dev/cncf/group/9qb7ddk/event/g9p7nqs)
+- [KubeAstra – Where the Power of Shakti Meets the Scale of Kubernetes](https://ocgroups.dev/cncf/group/9qb7ddk/event/22dmkpv)
+
+_Want me at your event? [Invite me to speak ᯓ➤](https://www.linkedin.com/in/abhaykumar-here/)_
